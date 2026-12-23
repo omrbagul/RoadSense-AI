@@ -1,0 +1,28 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# datasets and model artefacts
+data/raw/
+data/processed/
+datasets/
+runs/
+wandb/
+mlruns/
+models/*.pt
+models/*.onnx
+models/*.safetensors
+!models/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
