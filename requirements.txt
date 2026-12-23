@@ -1,0 +1,14 @@
+# Python 3.10–3.12 recommended
+numpy>=1.26,<3
+pandas>=2.1
+Pillow>=10.0
+opencv-python-headless>=4.9
+PyYAML>=6.0
+scikit-learn>=1.4
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.2
+transformers>=4.40
+sentence-transformers>=3.0
+streamlit>=1.35
+pytest>=8.0
